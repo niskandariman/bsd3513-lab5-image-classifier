@@ -1,0 +1,7 @@
+# CPU-only PyTorch wheels (smaller download, no CUDA)
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+torchvision
+streamlit>=1.68
+pandas
+pillow
