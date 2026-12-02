@@ -4,7 +4,7 @@ A simple CPU-only computer vision web app built with **PyTorch** and **Streamlit
 Upload JPG/PNG images and a ResNet-18 network pre-trained on ImageNet (1,000 classes)
 returns the **top-5 predicted classes** with probabilities, as a table and a bar chart.
 
-- **Live app:** _paste your Streamlit Cloud URL here_
+- **Live app:** https://bsd3513-lab5-image-classifier.streamlit.app
 - **Course:** BSD3513 Introduction to Artificial Intelligence, Chapter 5: Computer Vision
 
 ![App screenshot](screenshots/app.jpg)
